@@ -1,6 +1,6 @@
-# Defne İncekara'nın Claude skill'leri
+# Defne İncekara'nın Skill'leri
 
-Kendi yazdığım ve işimde kullandığım skill'ler. Hepsi ücretsiz.
+Eğitimlerimde ve işimde kullandığım skill'ler. Hepsi ücretsiz.
 Kütüphanenin tamamı: https://defneincekara.com/claude-skills.html
 
 | Skill | Ne yapar |
