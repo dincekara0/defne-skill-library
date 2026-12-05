@@ -5,20 +5,18 @@ description: >-
   sohbet geçmişini Obsidian'da etiketli, birbirine bağlı notlara çevirir; Karpathy
   Wiki yapısını (raw/ ve wiki/ klasörleri, CLAUDE.md) kurar; Gmail, Granola ve
   NotebookLM bağlantılarını, iMessage Channels'ı ve /today, /ideas, /create
-  komutlarını ekler. Charlie Hills'in MarTech AI bültenindeki "How to build a second
-  brain with Obsidian and Claude Code" kurulumunun Defne İncekara uyarlamasıdır. Şu
-  taleplerde kullan: "ikinci beyin kur", "Karpathy wiki kur", "ChatGPT dışa aktarımımı
+  komutlarını ekler. Defne İncekara'nın "İkinci Beynini Kurmak" yazısındaki
+  kurulum. Şu taleplerde kullan: "ikinci beyin kur", "Karpathy wiki kur", "ChatGPT dışa aktarımımı
   ne yapacağım", "sohbetlerimi Obsidian'da düzenle", "Obsidian + Claude Code kurulumu",
   "iMessage'dan wiki'me yazmak istiyorum", "/today komutu kur". English triggers too:
-  "set up my second brain", "build the Karpathy wiki", "follow Charlie's newsletter
-  setup", "organise my AI conversations", "I exported my ChatGPT data what now".
+  "set up my second brain", "build the Karpathy wiki", "organise my AI conversations", "I exported my ChatGPT data what now".
   Kullanıcı üç adımdan yalnız birini (Yapay Zeka Beyni, Karpathy Wiki, Channels ve
   komutlar) anarsa da kullan.
 ---
 
 # İkinci Beyin: Obsidian + Claude Code
 
-Bu kurulumu Charlie Hills'in MarTech AI bülteninden aldım ("How to build a second brain with Obsidian and Claude Code") ve Türkçeye, kendi anlatımıma uyarladım. Fikir basit: masaüstünde duran dışa aktarım dosyaları ve dağınık araştırma notları, telefondan konuşabildiğin canlı bir wiki'ye dönüşüyor.
+Bu kurulumu "İkinci Beynini Kurmak" yazımda anlattım: https://blog.defneincekara.com/p/ikinci-beyin-kurulumu. Fikir basit: masaüstünde duran dışa aktarım dosyaları ve dağınık araştırma notları, telefondan konuşabildiğin canlı bir wiki'ye dönüşüyor.
 
 Üç adım var. Kullanıcı üçünü birden de yapabilir, yalnız birini de. İlk iş hangisini istediğini sor.
 
@@ -46,7 +44,7 @@ Hiçbir şeye dokunmadan önce neyin kurulu olduğunu sor:
 
 Obsidian yoksa https://obsidian.md adresini ver ve kurulana kadar bekle. ChatGPT dışa aktarımı istenmediyse önce onu başlat (Adım 1'de anlatılıyor), o arka planda hazırlanırken diğer işlere geçersiniz.
 
-Beynin nerede duracağını da sor. Varsayılan: `~/Desktop/Brain`. Tek kelime, boşluksuz. Charlie klasöre "LLM Brain" adını verdiğinde boşluk yüzünden sorun yaşamış. Kullanıcı itiraz etmezse `Brain` kullan.
+Beynin nerede duracağını da sor. Varsayılan: `~/Desktop/Brain`. Tek kelime, boşluksuz. "LLM Brain" gibi boşluklu bir ad dosya yollarını bozuyor. Kullanıcı itiraz etmezse `Brain` kullan.
 
 ## Adım 1: Yapay Zeka Beynini kur
 
@@ -183,7 +181,7 @@ NotebookLM'in kurulumunda Claude Code'un dışında yapılması gereken tek sefe
 
 ### 3b. iMessage Channels
 
-Charlie'nin "insanlar buna bayılıyor" dediği kısım. Kullanıcı Mac'inde kendi numarasına gelen iMessage'ları dinleyen bir servis kurar; servis mesajı wiki'ye göre işler ve aynı yazışmada cevap verir.
+Kurulumun en çok şaşırtan kısmı. Kullanıcı Mac'inde kendi numarasına gelen iMessage'ları dinleyen bir servis kurar; servis mesajı wiki'ye göre işler ve aynı yazışmada cevap verir.
 
 > Terminal'de şunu çalıştır:
 >
@@ -232,7 +230,7 @@ Kaydedildikten sonra komutlar telefondan da çalışır. Kullanıcı kendine iMe
 
 Bir sonraki hamleyi öner: `raw/` klasörüne yeni bir kaynak at, sonra kendine iMessage'dan `/create [o kaynaktan bir konu]` yaz. Döngünün kapandığını o an hissedersin.
 
-Bir adımda takıldıysa baştan başlatma. Orijinal bültene yönlendir ve takıldığı noktayı birlikte çözmeyi teklif et.
+Bir adımda takıldıysa baştan başlatma. İkinci Beynini Kurmak yazısına (https://blog.defneincekara.com/p/ikinci-beyin-kurulumu) yönlendir ve takıldığı noktayı birlikte çözmeyi teklif et.
 
 ## Sık yaşanan sorunlar
 
