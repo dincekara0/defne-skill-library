@@ -5,7 +5,7 @@ Kütüphanenin tamamı: https://defneincekara.com/claude-skills.html
 
 | Skill | Ne yapar |
 |---|---|
-| [ai-second-brain](skills/ai-second-brain) | ChatGPT ve Claude geçmişini Obsidian'da bağlantılı notlara çevirir, Karpathy Wiki'yi kurar, iMessage ve /today, /ideas, /create komutlarıyla wiki'yi telefondan konuşulur hale getirir. Charlie Hills'in MarTech AI bültenindeki kurulumun uyarlaması. |
+| [ai-second-brain](skills/ai-second-brain) | ChatGPT ve Claude geçmişini Obsidian'da bağlantılı notlara çevirir, Karpathy Wiki'yi kurar, iMessage ve /today, /ideas, /create komutlarıyla wiki'yi telefondan konuşulur hale getirir. Yazısı: [İkinci Beynini Kurmak](https://blog.defneincekara.com/p/ikinci-beyin-kurulumu). |
 
 ## Kurulum
 
