@@ -3,7 +3,7 @@ name: ai-second-brain
 description: >-
   Kullanıcıyı adım adım ikinci beyin kurulumundan geçirir: ChatGPT ve Claude
   sohbet geçmişini Obsidian'da etiketli, birbirine bağlı notlara çevirir; Karpathy
-  Wiki yapısını (raw/ ve wiki/ klasörleri, CLAUDE.md) kurar; Gmail, Granola ve
+  Wiki yapısını (raw/ ve wiki/ klasörleri, CLAUDE.md) kurar; Gmail, Google Takvim ve
   NotebookLM bağlantılarını, iMessage Channels'ı ve /today, /ideas, /create
   komutlarını ekler. Defne İncekara'nın "İkinci Beynini Kurmak" yazısındaki
   kurulum. Şu taleplerde kullan: "ikinci beyin kur", "Karpathy wiki kur", "ChatGPT dışa aktarımımı
@@ -22,7 +22,7 @@ Bu kurulumu "İkinci Beynini Kurmak" yazımda anlattım: https://blog.defneincek
 
 1. **Yapay Zeka Beyni.** ChatGPT ve Claude geçmişini dışa aktar, Obsidian'da etiketli ve bağlantılı markdown notlara çevir.
 2. **Karpathy Wiki.** `raw/` ve `wiki/` klasörlerini, Karpathy'nin CLAUDE.md talimat dosyasıyla kur. Claude Code ham araştırmadan yaşayan bir wiki derlesin.
-3. **Canlı wiki.** Bağlantıları ekle (Gmail, NotebookLM, Granola), iMessage Channels'ı kur, /today, /ideas ve /create komutlarını oluştur.
+3. **Canlı wiki.** Bağlantıları ekle (Gmail, Google Takvim, NotebookLM), iMessage Channels'ı kur, /today, /ideas ve /create komutlarını oluştur.
 
 ## Bu skill nasıl kullanılır
 
@@ -159,12 +159,12 @@ Bu adım duran bir wiki'yi telefondan konuşabildiğin bir şeye çevirir. Üç 
 Önce kurulmaya değer üç bağlantı:
 
 - **Gmail:** iletilen yazılar, araştırma bağlantıları, e-posta yazışmaları
-- **Granola:** toplantı transkriptleri, kararlar, aksiyonlar
+- **Google Takvim:** toplantılar, katılımcılar, günün akışı
 - **NotebookLM:** mevcut not defterlerini çekmek
 
 Kullanıcının istediği her biri için Claude Code'a şunu söyle:
 
-> Connect to my [Gmail / Granola / NotebookLM] so you can pull new content into the wiki.
+> Connect to my [Gmail / Google Calendar / NotebookLM] so you can pull new content into the wiki.
 
 NotebookLM'in kurulumunda Claude Code'un dışında yapılması gereken tek seferlik bir tarayıcı girişi var. Kullanıcıya eşlik et:
 
@@ -209,9 +209,9 @@ Başlangıç için üç komut. Her biri için promptu kullanıcıya ver ve Claud
 
 > Create a slash command called /today that reads my Google Calendar for today's meetings, checks my Gmail for anything urgent, and cross-references both against my wiki for relevant context on the people and projects involved. Give me a prioritised plan for the day. Save it as a file so I can run /today any time.
 
-**/ideas: içerik fikirleri** (Granola, Gmail ve wiki gerekir)
+**/ideas: içerik fikirleri** (Google Takvim, Gmail ve wiki gerekir)
 
-> Create a slash command called /ideas that reads my recent Granola meeting transcripts, latest Gmail threads, and wiki pages, finds patterns and emerging topics across all of them, and generates ideas for content I should create, topics I should write about, and opportunities I might be missing. Save it as a file so I can run /ideas any time.
+> Create a slash command called /ideas that reads my recent Google Calendar meetings, latest Gmail threads, and wiki pages, finds patterns and emerging topics across all of them, and generates ideas for content I should create, topics I should write about, and opportunities I might be missing. Save it as a file so I can run /ideas any time.
 
 **/create: içerik taslağı** (wiki gerekir)
 
