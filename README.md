@@ -6,6 +6,7 @@ Kütüphanenin tamamı: https://defneincekara.com/claude-skills.html
 | Skill | Ne yapar |
 |---|---|
 | [ai-second-brain](skills/ai-second-brain) | ChatGPT ve Claude geçmişini Obsidian'da bağlantılı notlara çevirir, Karpathy Wiki'yi kurar, iMessage ve /today, /ideas, /create komutlarıyla wiki'yi telefondan konuşulur hale getirir. Yazısı: [İkinci Beynini Kurmak](https://blog.defneincekara.com/p/ikinci-beyin-kurulumu). |
+| [kacak-ajan-kontrol](skills/kacak-ajan-kontrol) | Yeni bir yapay zeka ajanı önerisini yedi parçalı mimari karta göre tarar; hesaptaki ajanların ve skill'lerin envanterini çıkarıp risklerini puanlar. |
 
 ## Kurulum
 
@@ -14,9 +15,10 @@ Kütüphanenin tamamı: https://defneincekara.com/claude-skills.html
 ```bash
 git clone https://github.com/dincekara0/defne-skill-library.git
 cp -r defne-skill-library/skills/ai-second-brain ~/.claude/skills/
+cp -r defne-skill-library/skills/kacak-ajan-kontrol ~/.claude/skills/
 ```
 
-**Claude uygulaması (claude.ai):** Ayarlar, Yetenekler bölümünden skill klasörünü zip olarak yükleyin. Hazır zip: https://defneincekara.com/claude-skills/indir/ai-second-brain.skill
+**Claude uygulaması (claude.ai):** Ayarlar, Yetenekler bölümünden skill klasörünü zip olarak yükleyin. Hazır zip dosyaları: https://defneincekara.com/claude-skills/indir/ai-second-brain.skill, https://defneincekara.com/claude-skills/indir/kacak-ajan-kontrol.skill
 
 ## Lisans
 
