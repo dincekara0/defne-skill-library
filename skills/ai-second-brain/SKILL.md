@@ -4,7 +4,7 @@ description: >-
   Kullanıcıyı adım adım ikinci beyin kurulumundan geçirir: ChatGPT ve Claude
   sohbet geçmişini Obsidian'da etiketli, birbirine bağlı notlara çevirir; Karpathy
   Wiki yapısını (raw/ ve wiki/ klasörleri, CLAUDE.md) kurar; Gmail, Google Takvim ve
-  NotebookLM bağlantılarını, iMessage Channels'ı ve /today, /ideas, /create
+  Google Drive bağlantılarını, iMessage Channels'ı ve /today, /ideas, /create
   komutlarını ekler. Defne İncekara'nın "İkinci Beynini Kurmak" yazısındaki
   kurulum. Şu taleplerde kullan: "ikinci beyin kur", "Karpathy wiki kur", "ChatGPT dışa aktarımımı
   ne yapacağım", "sohbetlerimi Obsidian'da düzenle", "Obsidian + Claude Code kurulumu",
@@ -22,13 +22,13 @@ Bu kurulumu "İkinci Beynini Kurmak" yazımda anlattım: https://blog.defneincek
 
 1. **Yapay Zeka Beyni.** ChatGPT ve Claude geçmişini dışa aktar, Obsidian'da etiketli ve bağlantılı markdown notlara çevir.
 2. **Karpathy Wiki.** `raw/` ve `wiki/` klasörlerini, Karpathy'nin CLAUDE.md talimat dosyasıyla kur. Claude Code ham araştırmadan yaşayan bir wiki derlesin.
-3. **Canlı wiki.** Bağlantıları ekle (Gmail, Google Takvim, NotebookLM), iMessage Channels'ı kur, /today, /ideas ve /create komutlarını oluştur.
+3. **Canlı wiki.** Bağlantıları ekle (Gmail, Google Takvim, Google Drive), iMessage Channels'ı kur, /today, /ideas ve /create komutlarını oluştur.
 
 ## Bu skill nasıl kullanılır
 
 Karşındaki büyük ihtimalle teknik biri değil. Birçoğu Terminal'i ilk kez açıyor. Sade Türkçe konuş, komut satırını bildiğini varsayma, her komuttan önce ne yaptığını tek cümleyle söyle.
 
-Bu skill bir sohbeti yönetir. Her adımda iki tür iş var: Claude Code'un yapabildikleri (klasör açmak, dosya indirmek, başka skill kurmak, komut dosyası yazmak) ve yalnız kullanıcının yapabildikleri (OpenAI'den dışa aktarım istemek, macOS ayarlarından izin vermek, tarayıcıda NotebookLM'e giriş yapmak). Hangisinin hangisi olduğunu açıkça söyle. Top kullanıcıdayken dur ve bekle.
+Bu skill bir sohbeti yönetir. Her adımda iki tür iş var: Claude Code'un yapabildikleri (klasör açmak, dosya indirmek, başka skill kurmak, komut dosyası yazmak) ve yalnız kullanıcının yapabildikleri (OpenAI'den dışa aktarım istemek, macOS ayarlarından izin vermek, bir bağlantıya tarayıcıdan izin vermek). Hangisinin hangisi olduğunu açıkça söyle. Top kullanıcıdayken dur ve bekle.
 
 Kullanıcı "1. adımı zaten yaptım, geç" ya da "sadece 3. adımı yapalım" derse öyle yap. Önce neyin kurulu olduğunu doğrula, sonra oradan devam et.
 
@@ -132,9 +132,9 @@ ls -la ~/Desktop/Brain/CLAUDE.md
 
 > Finder'da raw klasörünü aç. Başlamak için tek bir konuda 5 ile 10 kaynak bırak: PDF'ler, kaydettiğin yazılar, transkriptler, notlar. Bitince bana söyle.
 
-**B. NotebookLM'den çek.** Bunun için NotebookLM skill'i gerekir. Kullanıcı bu yolu seçerse skill'i kur ve girişte ona eşlik et (kurulum Adım 3a'da, NotebookLM bağlantısıyla aynı). Kurulunca not defterinin adresini iste ve şunu çalıştır:
+**B. Google Drive'dan çek.** Bunun için Google Drive bağlantısı gerekir. Kullanıcı bu yolu seçerse bağlantıyı kur (Adım 3a'da anlatılıyor). Kurulunca kaynakların durduğu klasörün adını ya da bağlantısını iste ve şunu çalıştır:
 
-> Pull all the sources from this NotebookLM notebook and save them as files in ~/Desktop/Brain/raw: [kullanıcının yapıştırdığı adres]
+> Pull all the files from this Google Drive folder and save them as files in ~/Desktop/Brain/raw: [kullanıcının yapıştırdığı klasör adı ya da bağlantısı]
 
 ### 2c. Wiki'yi derle (bunu Claude Code yapar)
 
@@ -160,24 +160,13 @@ Bu adım duran bir wiki'yi telefondan konuşabildiğin bir şeye çevirir. Üç 
 
 - **Gmail:** iletilen yazılar, araştırma bağlantıları, e-posta yazışmaları
 - **Google Takvim:** toplantılar, katılımcılar, günün akışı
-- **NotebookLM:** mevcut not defterlerini çekmek
+- **Google Drive:** kayıtlı belgeler, PDF'ler, sunumlar
 
 Kullanıcının istediği her biri için Claude Code'a şunu söyle:
 
-> Connect to my [Gmail / Google Calendar / NotebookLM] so you can pull new content into the wiki.
+> Connect to my [Gmail / Google Calendar / Google Drive] so you can pull new content into the wiki.
 
-NotebookLM'in kurulumunda Claude Code'un dışında yapılması gereken tek seferlik bir tarayıcı girişi var. Kullanıcıya eşlik et:
-
-1. Claude Code'da şunu çalıştır: `Install the NotebookLM skill so I can pull sources from my notebooks.`
-2. Kurulum bitince kullanıcıya:
-
-> Yepyeni bir Terminal penceresi aç (bunu Claude Code'un içinde çalıştırma). Şunu yaz:
->
-> ```bash
-> notebooklm login
-> ```
->
-> Bir tarayıcı açılacak. Google hesabınla giriş yap, NotebookLM ana sayfası tam yüklenene kadar bekle, sonra Terminal'e dönüp Enter'a bas. O Terminal penceresini kapat. Bu kadar.
+Her bağlantı ilk kez kurulurken tarayıcıda Google hesabına giriş ve izin ekranı açılır. Bu adım yalnız kullanıcıya ait: hangi hesapla giriş yapacağını ve izin vereceğini söyle, onaylayınca devam et.
 
 ### 3b. iMessage Channels
 
@@ -236,7 +225,7 @@ Bir adımda takıldıysa baştan başlatma. İkinci Beynini Kurmak yazısına (h
 
 - **Klasör adında boşluk var** ("Brain" yerine "LLM Brain"). Claude Code'un dosya yolları bozulur. Her zaman tek kelimelik klasör adı kullan.
 - **Kullanıcı `cd` yapmadan `claude` çalıştırıyor.** Claude Code, Terminal hangi klasördeyse oradan okur. `cd` atlanırsa alt ajanlar dışa aktarım dosyalarını göremez. Her düzenleme ya da işleme adımından önce çalışma klasörünü yeniden doğrula.
-- **NotebookLM girişi Claude Code'un içinde deneniyor.** Ayrı bir Terminal penceresinde yapılmalı, yoksa tarayıcıya geçiş başarısız olur.
+- **Bağlantı yanlış Google hesabıyla kuruldu.** Takvim boş, Drive klasörü görünmüyor gibi görünür. Bağlantıyı kaldırıp doğru hesapla yeniden kur.
 - **Mac uyuyunca ya da Claude Code kapanınca Channels duruyor.** `claude --resume` geri getirir. Bozuldu sanmasın diye kullanıcıya baştan söyle.
 - **Full Disk Access seçeneği görünmüyor.** macOS bazen izinden sonra Terminal'in yeniden başlatılmasını ister. Terminal'i tamamen kapat (Cmd+Q) ve tekrar aç.
 - **Gist indirmesi başarısız.** Adım 2a'daki WebFetch ve Write yoluna geç.
