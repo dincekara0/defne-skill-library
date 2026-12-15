@@ -7,6 +7,7 @@ Kütüphanenin tamamı: https://defneincekara.com/claude-skills.html
 |---|---|
 | [ai-second-brain](skills/ai-second-brain) | ChatGPT ve Claude geçmişini Obsidian'da bağlantılı notlara çevirir, Karpathy Wiki'yi kurar, iMessage ve /today, /ideas, /create komutlarıyla wiki'yi telefondan konuşulur hale getirir. Yazısı: [İkinci Beynini Kurmak](https://blog.defneincekara.com/p/ikinci-beyin-kurulumu). |
 | [kacak-ajan-kontrol](skills/kacak-ajan-kontrol) | Yeni bir yapay zeka ajanı önerisini yedi parçalı mimari karta göre tarar; hesaptaki ajanların ve skill'lerin envanterini çıkarıp risklerini puanlar. |
+| [ajan-tasarim-gorusmesi](skills/ajan-tasarim-gorusmesi) | Bir yapay zeka ajanı kurmadan önce 14 konuda tek tek soru sorar; ajan mı sabit iş akışı mı gerektiğine dürüstçe karar verir, tasarım dokümanını ve ilk pilot sürümünü hazırlar. |
 | [dwg-analiz](skills/dwg-analiz) | AutoCAD DWG dosyalarını açık kaynak LibreDWG ile okur; katman, blok, metin, ölçü ve geometriyi çıkarır, planı görselleştirir. |
 
 ## Kurulum
@@ -18,9 +19,10 @@ git clone https://github.com/dincekara0/defne-skill-library.git
 cp -r defne-skill-library/skills/ai-second-brain ~/.claude/skills/
 cp -r defne-skill-library/skills/kacak-ajan-kontrol ~/.claude/skills/
 cp -r defne-skill-library/skills/dwg-analiz ~/.claude/skills/
+cp -r defne-skill-library/skills/ajan-tasarim-gorusmesi ~/.claude/skills/
 ```
 
-**Claude uygulaması (claude.ai):** Ayarlar, Yetenekler bölümünden skill klasörünü zip olarak yükleyin. Hazır zip dosyaları: https://defneincekara.com/claude-skills/indir/ai-second-brain.skill, https://defneincekara.com/claude-skills/indir/kacak-ajan-kontrol.skill, https://defneincekara.com/claude-skills/indir/dwg-analiz.skill
+**Claude uygulaması (claude.ai):** Ayarlar, Yetenekler bölümünden skill klasörünü zip olarak yükleyin. Hazır zip dosyaları: https://defneincekara.com/claude-skills/indir/ai-second-brain.skill, https://defneincekara.com/claude-skills/indir/kacak-ajan-kontrol.skill, https://defneincekara.com/claude-skills/indir/dwg-analiz.skill, https://defneincekara.com/claude-skills/indir/ajan-tasarim-gorusmesi.skill
 
 ## Lisans
 
